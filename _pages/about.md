@@ -26,7 +26,14 @@ I’m Luís Pedro Borges, a **Ph.D. student (in progress)** at Instituto Superio
 
 ## Selected Work
 
+{% assign scale = site.publications | where: "permalink", "/publications/scale/" | first %}
 <div class="selected-work">
+  <article class="work-item">
+    <p class="work-meta">Learned sparse retrieval · {% if scale.status == 'accepted' %}Accepted for {% endif %}{{ scale.venue | escape }}</p>
+    <h3><a href="{{ scale.url | relative_url }}">Making search times more predictable with SCALE</a></h3>
+    <p>On MS MARCOv1 Dev, combining SCALE with SPLADE.Lex cut mean query latency by 44% compared with SPLADEv3, from 108 to 60 ms. Ranking quality also improved.</p>
+    <a class="work-link" href="{{ scale.url | relative_url }}">How SCALE works <span aria-hidden="true">→</span></a>
+  </article>
   <article class="work-item">
     <p class="work-meta">Learned sparse retrieval · ICTIR 2023</p>
     <h3><a href="{{ '/publications/kale/' | relative_url }}">KALE: sparse lexical expansion</a></h3>
