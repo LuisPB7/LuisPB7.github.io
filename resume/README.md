@@ -12,4 +12,8 @@ Alternatively, upload `cv.tex` to Overleaf and compile with XeLaTeX. The source 
 
 Keep the Ph.D. explicitly in progress. The IEC Working Holiday statement reflects approval for up to two years and planned activation on arrival; update it when the actual permit is issued. Employer sponsorship wording applies only during the permit period.
 
-The current INESC-ID appointment and phone number were confirmed by Luís. He also confirmed he was the main developer of the research systems, with the other contributors acting as advisors; the experience bullets reflect that contribution. Published author lists remain intact. Research metrics come from his dissertation: EmberTiny / SimLM in Tables 4.1 and 4.3; SCALE + SPLADE.Lex / SPLADEv3 in Table 5.4. These are benchmark results, not production service claims.
+Luís confirmed the current INESC-ID appointment, phone number and his role as main developer of the research systems. The other contributors served as advisors. The citations retain the original author lists.
+
+The dissertation reports the EmberTiny and SimLM results in Tables 4.1 and 4.3. Table 5.4 and Table 5 of the SCALE paper report the comparison of SCALE + SPLADE.Lex with SPLADEv3 on MS MARCOv1 Dev. The 44% reduction refers to mean query latency on that benchmark.
+
+SCALE was accepted for EACL 2027 Findings. Add a link to the citation once the paper is publicly available.

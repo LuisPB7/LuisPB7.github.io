@@ -23,7 +23,7 @@
 \raggedright
 \newcommand{\cvsection}[1]{\vspace{9pt}{\large\bfseries #1}\par\vspace{2pt}\hrule\vspace{5pt}}
 \newcommand{\entry}[3]{\textbf{#1}\hfill{\small #2}\par\nopagebreak{#3}\par\nopagebreak}
-\newcommand{\publication}[3]{\textbf{#1}\par #2\par \href{#3}{Paper}\par\vspace{5pt}}
+\newcommand{\publication}[3]{\textbf{\href{#3}{#1}}\par #2\par\vspace{5pt}}
 
 \begin{document}
 {\fontsize{25}{28}\selectfont\bfseries Luís Pedro Borges}\par
@@ -57,10 +57,10 @@ Machine learning and information retrieval researcher with a \textbf{Ph.D. in pr
 \vspace{4pt}
 \entry{Doctoral Research - Ph.D. in progress}{Sep 2019 - Present}{Instituto Superior Técnico / INESC-ID and Carnegie Mellon University}
 \begin{itemize}
+  \item Developed \textbf{SCALE}, a sparse retriever that learns its own vocabulary. On MS MARCOv1 Dev, SCALE with SPLADE.Lex cut \textbf{mean query latency by 44\%} (108 to 60 ms) and raised MRR@10 from 0.400 to 0.415 compared with SPLADEv3. Accepted for \textbf{EACL 2027 Findings}.
   \item Developed \textbf{KALE}, connecting learned sparse query and document representations with efficient inverted index search; evaluated on MS MARCO, TREC and BEIR.
   \item Conducted PyTorch distillation experiments using approximately \textbf{45 million existing synthetic query-passage judgments}, with training on a single NVIDIA A100 GPU.
   \item Developed and evaluated \textbf{EmberTiny}, a retriever with 14.5M parameters that retained \textbf{97\% of the MRR@10 of its SimLM teacher with 110M parameters} on MS MARCOv1 (0.403 versus 0.415).
-  \item Developed \textbf{SCALE} and evaluated it with \textbf{SPLADE.Lex}: \textbf{44\% lower mean index search latency} than SPLADEv3 (60 versus 108 ms), with MRR@10 improving from 0.400 to 0.415 in MS MARCOv1 dissertation experiments.
   \item Developed retrieval and zero-shot LLM re-ranking for Tip-of-the-Tongue search across domains; published at SIGIR 2024, with \href{https://github.com/LuisPB7/TipTongue}{public code and data}.
 \end{itemize}
 
@@ -99,6 +99,9 @@ Thesis: \emph{Detecting Fake News Using Deep Neural Networks}.\par
 \entry{B.Sc. in Information Systems and Computer Engineering}{2013 - 2016}{Instituto Superior Técnico, University of Lisbon}
 
 \cvsection{Selected Publications}
+\textbf{Learned Sparse Retrieval with Predictable Costs and Tail Latencies}\par
+L. Borges, B. Martins and J. Callan. Accepted for \emph{EACL 2027 Findings}.\par
+\vspace{5pt}
 \publication{Generalizable Tip-of-the-Tongue Retrieval with LLM Re-ranking}
 {L. Borges, R. Jha, J. Callan and B. Martins. \emph{SIGIR}, 2024.}
 {https://doi.org/10.1145/3626772.3657917}

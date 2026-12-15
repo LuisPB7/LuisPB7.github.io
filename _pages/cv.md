@@ -4,6 +4,14 @@ title: "Curriculum Vitae"
 permalink: /cv/
 redirect_from:
   - /resume
+selected_publications:
+  - url: /publications/scale/
+  - url: /publications/tip-of-the-tongue-llm-reranking/
+    venue: SIGIR
+  - url: /publications/kale/
+    venue: ICTIR
+  - url: /publications/neural-reranking-ensembles/
+    venue: ECIR
 description: "Luís Pedro Borges: research experience, education and technical skills. Ph.D. in progress; seeking research, ML and data roles in Canada and Europe. Canadian IEC Working Holiday approved; permit activation on arrival."
 ---
 
@@ -48,6 +56,12 @@ Instituto Superior Técnico, University of Lisbon · 2013–2016
 - **Machine learning:** PyTorch, TensorFlow, Keras, NumPy, SciPy and scikit-learn.
 - **Programming:** Python, C, C++ and Java.
 
-## Publications
+## Selected Publications
 
-Research published at JDIQ, ECIR, ICTIR, SIGIR and TREC. [See the publication list, papers and available code]({{ '/publications/' | relative_url }}).
+{% for item in page.selected_publications %}
+{% assign paper = site.publications | where: 'permalink', item.url | first %}
+- [**{{ paper.title }}**]({{ paper.url | relative_url }})<br>
+  {{ paper.authors }} · {% if paper.status == 'accepted' %}Accepted for {{ paper.venue }}{% else %}{{ item.venue | default: paper.venue }} {{ paper.date | date: "%Y" }}{% endif %}
+{% endfor %}
+
+[See all publications, papers and available code]({{ '/publications/' | relative_url }}).
